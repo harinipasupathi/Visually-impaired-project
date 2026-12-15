@@ -22,7 +22,7 @@ from ultralytics import YOLO
 from google.colab import drive
 drive.mount('/content/drive')
 
-dataset_path = "/content/drive/MyDrive/currencyDetection.v2i.yolov8"
+dataset_path = "curr_path"
 
 model = YOLO("yolov8n.pt")
 
