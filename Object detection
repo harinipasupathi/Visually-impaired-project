@@ -16,7 +16,7 @@ for subdir in ['images/train', 'images/val'']:
     resize_images(f'/content/drive/MyDrive/object(yolo)')
  
  data_yaml = """
-path: 'obj_data'  # Dataset root path
+path: 'obj_path'  # Dataset root path
 train: train/images
 val: val/images  # Changed from valid to val
 nc: 8
